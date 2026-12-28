@@ -1,0 +1,8 @@
+# MATLAB/Simulink temporary files
+*.slxc
+*.asv
+*.autosave
+*.mex*
+slprj/
+*.slx.r20*
+.DS_Store
